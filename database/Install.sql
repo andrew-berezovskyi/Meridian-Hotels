@@ -1,6 +1,14 @@
 :ON ERROR EXIT
 -- Run from the repository root using sqlcmd or SSMS SQLCMD mode.
 -- Fresh installation only: refuse to overwrite an existing database.
+SET ANSI_NULLS ON;
+SET ANSI_PADDING ON;
+SET ANSI_WARNINGS ON;
+SET ARITHABORT ON;
+SET CONCAT_NULL_YIELDS_NULL ON;
+SET QUOTED_IDENTIFIER ON;
+SET NUMERIC_ROUNDABORT OFF;
+GO
 USE master;
 GO
 IF DB_ID(N'HotelManagement') IS NOT NULL

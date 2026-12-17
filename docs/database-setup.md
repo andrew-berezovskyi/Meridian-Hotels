@@ -10,7 +10,7 @@ The first batch refuses to proceed if the database already exists. Installation 
 
 ## Manual SSMS order
 
-Connect to the intended engine instance. Run the following files from `database/scripts/` once, in order, on a new database. Stop at the first error.
+Connect to the intended engine instance. Use the session SET options at the top of `Install.sql` (especially `QUOTED_IDENTIFIER ON`, required by the filtered payment index). Run the following files from `database/scripts/` once, in order, on a new database. Stop at the first error.
 
 | Order | File | Purpose |
 | --- | --- | --- |
