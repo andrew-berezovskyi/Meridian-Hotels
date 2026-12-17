@@ -1,8 +1,10 @@
-# Meridian Hotels — Hotel Management System
+# Meridian Hotels
+
+[![Build and database checks](https://github.com/andrew-berezovskyi/Meridian-Hotels/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-berezovskyi/Meridian-Hotels/actions/workflows/ci.yml)
 
 A Windows Forms desktop application backed by a Microsoft SQL Server database. The project demonstrates hotel room availability, booking searches, payment summaries, service management, and transactional tariff updates using ADO.NET.
 
-The interface and most original code comments are in Ukrainian. This README and the setup documentation are in English.
+The application is a database-programming coursework project. The interface and most original code comments are in Ukrainian. For the source and import history, see the [import notes](docs/import-notes.md).
 
 ## Features
 
@@ -13,7 +15,7 @@ The interface and most original code comments are in Ukrainian. This README and 
 - **Tariffs:** update two service prices atomically and demonstrate rollback when a negative price violates a database constraint.
 - **Database:** 13 related tables, foreign keys, constraints, indexes, views, functions, stored procedures, triggers, and SQL query examples.
 
-This is an educational desktop project, not a production hotel platform. It does not implement user login or booking creation in the UI. Payment summaries include only `Succeeded` payments and do not deduct refunds.
+The desktop UI focuses on querying existing bookings and demonstrates transactional updates to services and tariffs. User login and booking creation are outside its scope. Payment summaries count `Succeeded` payments before refunds.
 
 ## Requirements
 
@@ -26,15 +28,15 @@ This is an educational desktop project, not a production hotel platform. It does
 | SQL tooling | SQL Server Management Studio (SSMS), or Microsoft `sqlcmd` |
 | Authentication | Windows authentication for the default local setup |
 
-SSMS alone does not install the SQL Server database engine. Package restore requires access to NuGet.
+SSMS alone does not install the SQL Server database engine. Package restore requires access to NuGet. The project targets `net10.0-windows` and pins `Microsoft.Data.SqlClient` to 8.0.0.
 
 ## Quick start
 
 ### 1. Get the repository
 
 ```powershell
-git clone https://github.com/andrew-berezovskyi/hotel-management-system-database.git
-cd hotel-management-system-database
+git clone https://github.com/andrew-berezovskyi/Meridian-Hotels.git
+cd Meridian-Hotels
 ```
 
 Alternatively, use **Code → Download ZIP** on GitHub and extract the ZIP before opening the solution.
@@ -85,19 +87,21 @@ dotnet build HotelManagement.slnx --configuration Release
 dotnet run --project src/HotelManagement.Desktop/HotelManagement.Desktop.csproj
 ```
 
-Use **Перевірити підключення** (“Check connection”) to verify the configured SQL Server connection.
+Use **Check connection** to verify the configured SQL Server connection. The control names below are translated from the Ukrainian interface.
 
 ## Try the demo
 
-1. Open **Номери** (“Rooms”), choose **Meridian Kyiv**, and set **1–15 November 2026**. Demo bookings use fixed October–November 2026 dates; today's dates may show no booked rooms.
-2. Open **Бронювання** (“Bookings”) and test hotel, status, and text filters.
-3. Open **Платежі** (“Payments”) and select a booking. A fresh seed has **7 successful payments totaling UAH 19,050** across all bookings.
-4. Open **Послуги** (“Services”), edit a price, and save. Refresh to read the persisted database value. Cancel edits discards local unsaved changes.
-5. Open **Зміна тарифів** (“Tariff changes”), choose two different services, and test both normal save and rollback. Refresh the services list to confirm the actual database values.
+1. Open **Rooms**, choose **Meridian Kyiv**, and set **1–15 November 2026**. Demo bookings use fixed October–November 2026 dates, so today's dates may show no booked rooms.
+2. Open **Bookings** and test hotel, status, and text filters.
+3. Open **Payments** and select a booking. A fresh seed has **7 successful payments totaling UAH 19,050** across all bookings.
+4. Open **Services**, edit a price, and save. Refresh to read the persisted database value. Cancel edits discards local unsaved changes.
+5. Open **Tariff changes**, choose two different services, and test both normal save and rollback. Refresh the services list to confirm the actual database values.
 
 A fresh installation contains 2 hotels, 20 rooms, 6 service definitions, 12 bookings, 9 payments, and 8 ordered service records. Initial prices come from the seed scripts; manual changes made in an earlier local database are not part of this seed.
 
-## Repository layout
+## Architecture and repository layout
+
+The Windows Forms screens call ADO.NET repositories via `Microsoft.Data.SqlClient`. SQL Server holds the schema, rules, and demo data. The UI reads availability and booking summaries from SQL-backed queries, while service and tariff edits use transactions.
 
 | Path | Contents |
 | --- | --- |
@@ -131,8 +135,12 @@ CI restores and builds the desktop app on Windows. A separate job installs a fre
 - **Unsupported target framework:** install the .NET 10 SDK and a compatible Visual Studio version; use the CLI if the IDE cannot open `.slnx`.
 - **No booked rooms shown:** select the fixed demo dates above.
 
+## Related project
+
+[Hotel Kyiv Manager](https://github.com/andrew-berezovskyi/hotel-management-system-software) is a separate hotel management project. Meridian Hotels has its own Windows Forms application, SQL Server installer, and demo data.
+
 ## Preserving your work
 
 Source code and SQL scripts can be recovered by cloning this repository. `bin`, `obj`, `.vs`, personal IDE settings, and local connection overrides are intentionally excluded.
 
-**A Git repository is not a backup of a live SQL Server database.** Before removing SQL Server data or clearing your only project copy, follow [the recovery checklist](docs/backup-and-recovery.md). Neither uploaded archive contains a `.bak` backup of your current database.
+Back up your live SQL Server database separately before removing SQL Server data or clearing your only project copy. Follow [the recovery checklist](docs/backup-and-recovery.md). The original archives contain source artifacts. A `.bak` backup of your current database must be created separately.
