@@ -1,5 +1,7 @@
 # Meridian Hotels
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 [![Build and database checks](https://github.com/andrew-berezovskyi/Meridian-Hotels/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-berezovskyi/Meridian-Hotels/actions/workflows/ci.yml)
 
 A Windows Forms desktop application backed by a Microsoft SQL Server database. The project demonstrates hotel room availability, booking searches, payment summaries, service management, and transactional tariff updates using ADO.NET.
@@ -144,3 +146,7 @@ CI restores and builds the desktop app on Windows. A separate job installs a fre
 Source code and SQL scripts can be recovered by cloning this repository. `bin`, `obj`, `.vs`, personal IDE settings, and local connection overrides are intentionally excluded.
 
 Back up your live SQL Server database separately before removing SQL Server data or clearing your only project copy. Follow [the recovery checklist](docs/backup-and-recovery.md). The original archives contain source artifacts. A `.bak` backup of your current database must be created separately.
+
+## License
+
+Andrew Berezovskyi’s original application, coursework SQL, and accompanying documentation are available under the [MIT License](LICENSE). Microsoft SQL Server and the separately installed [Microsoft.Data.SqlClient package](https://www.nuget.org/packages/Microsoft.Data.SqlClient/8.0.0) retain their own terms.
