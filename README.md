@@ -137,7 +137,7 @@ CI restores and builds the desktop app on Windows. A separate job installs a fre
 
 ## Related project
 
-[Hotel Kyiv Manager](https://github.com/andrew-berezovskyi/hotel-management-system-software) is a separate hotel management project. Meridian Hotels has its own Windows Forms application, SQL Server installer, and demo data.
+[Hotel Kyiv Manager](https://github.com/andrew-berezovskyi/Hotel-Kyiv-Manager) is a separate hotel management project. Meridian Hotels has its own Windows Forms application, SQL Server installer, and demo data.
 
 ## Preserving your work
 
