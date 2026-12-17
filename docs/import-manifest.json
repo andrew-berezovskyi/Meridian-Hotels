@@ -1,0 +1,498 @@
+[
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CheckRoomBooking.sql",
+    "repository_path": "database/scripts/CheckRoomBooking.sql",
+    "source_sha256": "9205529bf7454b03caaa3ef755e581e2b19130928d3b8ec213c09e083507636c",
+    "repository_sha256": "9205529bf7454b03caaa3ef755e581e2b19130928d3b8ec213c09e083507636c",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateBookingPaymentSummaryProcedure.sql",
+    "repository_path": "database/scripts/CreateBookingPaymentSummaryProcedure.sql",
+    "source_sha256": "c75810dcc2a52fe90dbc249c2ac54293bd3010de00db16d392504d27afc6e392",
+    "repository_sha256": "c75810dcc2a52fe90dbc249c2ac54293bd3010de00db16d392504d27afc6e392",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateBookingRoomCostFunction.sql",
+    "repository_path": "database/scripts/CreateBookingRoomCostFunction.sql",
+    "source_sha256": "1ee55efa58c5fa0fe0b134e8b67316bd9f309582092ecddb52b4a2d15d8e77d7",
+    "repository_sha256": "1ee55efa58c5fa0fe0b134e8b67316bd9f309582092ecddb52b4a2d15d8e77d7",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateBookingRules.sql",
+    "repository_path": "database/scripts/CreateBookingRules.sql",
+    "source_sha256": "61d95013cd2e0cac655f76860b836893f8974a59dd628d3693eb7a94487c61a2",
+    "repository_sha256": "61d95013cd2e0cac655f76860b836893f8974a59dd628d3693eb7a94487c61a2",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateClientBookingsFunction.sql",
+    "repository_path": "database/scripts/CreateClientBookingsFunction.sql",
+    "source_sha256": "5018b8811552017b9ca4f582a1769828915c346a37b74afcc699276ff056841d",
+    "repository_sha256": "5018b8811552017b9ca4f582a1769828915c346a37b74afcc699276ff056841d",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateDatabase.sql",
+    "repository_path": "database/scripts/CreateDatabase.sql",
+    "source_sha256": "37880790c9513692b53b8864b4455e06a28c610c241947a9572bc2cc3c9a84e4",
+    "repository_sha256": "37880790c9513692b53b8864b4455e06a28c610c241947a9572bc2cc3c9a84e4",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateHotelRoomSummaryCursorProcedure.sql",
+    "repository_path": "database/scripts/CreateHotelRoomSummaryCursorProcedure.sql",
+    "source_sha256": "1175bc8b4c69a710f780a09cb4aaa6383f8318b185e6c2f7b048304cd24081f2",
+    "repository_sha256": "1175bc8b4c69a710f780a09cb4aaa6383f8318b185e6c2f7b048304cd24081f2",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateHotelRules.sql",
+    "repository_path": "database/scripts/CreateHotelRules.sql",
+    "source_sha256": "8644931a94b7565c200675f31b8bcd818928028a8240c6699a99d612498b2aeb",
+    "repository_sha256": "8644931a94b7565c200675f31b8bcd818928028a8240c6699a99d612498b2aeb",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateIndexes.sql",
+    "repository_path": "database/scripts/CreateIndexes.sql",
+    "source_sha256": "523be40a07d538685f079030498af2b409aa646262de5b9f6fe5ce98394eb1c0",
+    "repository_sha256": "523be40a07d538685f079030498af2b409aa646262de5b9f6fe5ce98394eb1c0",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateRelationships.sql",
+    "repository_path": "database/scripts/CreateRelationships.sql",
+    "source_sha256": "b732e89d69bf18475b4a1abea99f5645dd223072f4b009cf3b088e48ad18dfac",
+    "repository_sha256": "b732e89d69bf18475b4a1abea99f5645dd223072f4b009cf3b088e48ad18dfac",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateRoomCatalogProcedure.sql",
+    "repository_path": "database/scripts/CreateRoomCatalogProcedure.sql",
+    "source_sha256": "3419624382e4305288a285c565392e306fc6f6459409b49903ee84b9d5b99e21",
+    "repository_sha256": "3419624382e4305288a285c565392e306fc6f6459409b49903ee84b9d5b99e21",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateRoomCatalogView.sql",
+    "repository_path": "database/scripts/CreateRoomCatalogView.sql",
+    "source_sha256": "76db8516a6eda2fda11329891574e028e31ca7006e2e7497bd082b10a197a953",
+    "repository_sha256": "76db8516a6eda2fda11329891574e028e31ca7006e2e7497bd082b10a197a953",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateRoomRules.sql",
+    "repository_path": "database/scripts/CreateRoomRules.sql",
+    "source_sha256": "eed4f51a32515d39f9dc262bbafcfc519f9cedad2160431e1f27a5daad8a8d01",
+    "repository_sha256": "eed4f51a32515d39f9dc262bbafcfc519f9cedad2160431e1f27a5daad8a8d01",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateServiceDeactivationTrigger.sql",
+    "repository_path": "database/scripts/CreateServiceDeactivationTrigger.sql",
+    "source_sha256": "7aa31b4982561ecc479f2babf0f14bf5ee363af186c87c7efb8f927de24f55a2",
+    "repository_sha256": "7aa31b4982561ecc479f2babf0f14bf5ee363af186c87c7efb8f927de24f55a2",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateStayRules.sql",
+    "repository_path": "database/scripts/CreateStayRules.sql",
+    "source_sha256": "4f357e50785677c4a70bf830d15068b3b711ab1443f3f30fe61092aca1b98b7d",
+    "repository_sha256": "4f357e50785677c4a70bf830d15068b3b711ab1443f3f30fe61092aca1b98b7d",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "CreateTables.sql",
+    "repository_path": "database/scripts/CreateTables.sql",
+    "source_sha256": "4fe45a9646667d383a0884d958766df0d00c7a7350d1dded6d5bfffebfc84a25",
+    "repository_sha256": "4fe45a9646667d383a0884d958766df0d00c7a7350d1dded6d5bfffebfc84a25",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "DataModification.sql",
+    "repository_path": "database/scripts/DataModification.sql",
+    "source_sha256": "bd76ccf38b17a4af38235e40d749b19c50500b2c77483d73ce61ede86c76c465",
+    "repository_sha256": "bd76ccf38b17a4af38235e40d749b19c50500b2c77483d73ce61ede86c76c465",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "ExpandHotelData.sql",
+    "repository_path": "database/scripts/ExpandHotelData.sql",
+    "source_sha256": "bbb651144ca2ccdb3892589d330f72d30261285978a984a140fe9cf99a7c3e92",
+    "repository_sha256": "bbb651144ca2ccdb3892589d330f72d30261285978a984a140fe9cf99a7c3e92",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "FilteringQueries.sql",
+    "repository_path": "database/scripts/FilteringQueries.sql",
+    "source_sha256": "3998cdfe43472ca550b6def72cb6647d791f03493d109188e23386859c9f45ea",
+    "repository_sha256": "3998cdfe43472ca550b6def72cb6647d791f03493d109188e23386859c9f45ea",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "GroupingQueries.sql",
+    "repository_path": "database/scripts/GroupingQueries.sql",
+    "source_sha256": "ea0a1e019afbc4be682352109cc094060588cadd9a4c819bba200ce3699727c2",
+    "repository_sha256": "ea0a1e019afbc4be682352109cc094060588cadd9a4c819bba200ce3699727c2",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "InsertBookings.sql",
+    "repository_path": "database/scripts/InsertBookings.sql",
+    "source_sha256": "3ee76a7b46b6cf6befe6432d1f04c6cbc57bff1563ab2473f6f73708b7b7a621",
+    "repository_sha256": "3ee76a7b46b6cf6befe6432d1f04c6cbc57bff1563ab2473f6f73708b7b7a621",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "InsertHotelData.sql",
+    "repository_path": "database/scripts/InsertHotelData.sql",
+    "source_sha256": "fdb1e4bc30a95fc05f3ebc89073a8f2d15b970cfc80e1d8e371c8787f8374ef0",
+    "repository_sha256": "fdb1e4bc30a95fc05f3ebc89073a8f2d15b970cfc80e1d8e371c8787f8374ef0",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "InsertPaymentsAndServices.sql",
+    "repository_path": "database/scripts/InsertPaymentsAndServices.sql",
+    "source_sha256": "f8dd5b4346a8c267663ed2f0f5fddfe935847e28628b84e81088225f8759468e",
+    "repository_sha256": "f8dd5b4346a8c267663ed2f0f5fddfe935847e28628b84e81088225f8759468e",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "InsertPeopleData.sql",
+    "repository_path": "database/scripts/InsertPeopleData.sql",
+    "source_sha256": "c463197418e79ed515103f423831f2e7f6425dc07e1155ace0b3b00aaec41375",
+    "repository_sha256": "c463197418e79ed515103f423831f2e7f6425dc07e1155ace0b3b00aaec41375",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "InsertStayData.sql",
+    "repository_path": "database/scripts/InsertStayData.sql",
+    "source_sha256": "9aa527fda14368d2788f9ebb5b18f6272125e68b3c7f8206aa54ceb1b98a389c",
+    "repository_sha256": "9aa527fda14368d2788f9ebb5b18f6272125e68b3c7f8206aa54ceb1b98a389c",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "JoinQueries.sql",
+    "repository_path": "database/scripts/JoinQueries.sql",
+    "source_sha256": "2416833a7e3e9d2231aa0dcf287bcf1674b44528c33310bcbf6f685f4009259f",
+    "repository_sha256": "2416833a7e3e9d2231aa0dcf287bcf1674b44528c33310bcbf6f685f4009259f",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "ProjectionAndSorting.sql",
+    "repository_path": "database/scripts/ProjectionAndSorting.sql",
+    "source_sha256": "78ee31184e0f63c202f475897026ffd0eeaac5612552e6dada59d8ab4ca906a1",
+    "repository_sha256": "78ee31184e0f63c202f475897026ffd0eeaac5612552e6dada59d8ab4ca906a1",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "SetOperations.sql",
+    "repository_path": "database/scripts/SetOperations.sql",
+    "source_sha256": "f0dafb4cc5e14f949b9ec47e14847e6af702867539b13fb15ad69db61285cca4",
+    "repository_sha256": "f0dafb4cc5e14f949b9ec47e14847e6af702867539b13fb15ad69db61285cca4",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "Subqueries.sql",
+    "repository_path": "database/scripts/Subqueries.sql",
+    "source_sha256": "92d8875e2162afb186a63b0c8b26f2bf32c15a80d29da266382e374000a2cf30",
+    "repository_sha256": "92d8875e2162afb186a63b0c8b26f2bf32c15a80d29da266382e374000a2cf30",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "TestEmployeeHotelTrigger.sql",
+    "repository_path": "database/scripts/TestEmployeeHotelTrigger.sql",
+    "source_sha256": "29c7909047acef8643e6dd64093547989417098f26e107fe93e625df64167952",
+    "repository_sha256": "29c7909047acef8643e6dd64093547989417098f26e107fe93e625df64167952",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagement(3).zip (identical SQL also in HotelManagementApp.zip)",
+    "source_path": "VerifyDatabase.sql",
+    "repository_path": "database/scripts/VerifyDatabase.sql",
+    "source_sha256": "7b7bddfbdae1c80a1e48def9a9f1aaddb9a7a2ac3427dc4231c322875331ede5",
+    "repository_sha256": "7b7bddfbdae1c80a1e48def9a9f1aaddb9a7a2ac3427dc4231c322875331ede5",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Data/BookingRepository.cs",
+    "repository_path": "src/HotelManagement.Desktop/Data/BookingRepository.cs",
+    "source_sha256": "d98e5bbe96acd4c5da427dc4d50ece750161540aa41efdc202613a300a866521",
+    "repository_sha256": "d98e5bbe96acd4c5da427dc4d50ece750161540aa41efdc202613a300a866521",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Data/Database.cs",
+    "repository_path": "src/HotelManagement.Desktop/Data/Database.cs",
+    "source_sha256": "95c9ba308ffcec729dd0426f1c61c2621524c1d82b9649ce285001389cf71059",
+    "repository_sha256": "5d2d0533bb68e3fc7a057c9df5324404bda82b3ea0a550abe8768d58146f6d0d",
+    "unchanged": false
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Data/HotelRepository.cs",
+    "repository_path": "src/HotelManagement.Desktop/Data/HotelRepository.cs",
+    "source_sha256": "6e29f04e2cc68df2c75073efe85b94e8e2553de3d5c3cbbdbac1acbfb3250f3a",
+    "repository_sha256": "6e29f04e2cc68df2c75073efe85b94e8e2553de3d5c3cbbdbac1acbfb3250f3a",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Data/PaymentRepository.cs",
+    "repository_path": "src/HotelManagement.Desktop/Data/PaymentRepository.cs",
+    "source_sha256": "b302ea7a0a0e33d9aff6e1a2143dff1e3402df926ab091d6288138658f713b13",
+    "repository_sha256": "b302ea7a0a0e33d9aff6e1a2143dff1e3402df926ab091d6288138658f713b13",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Data/RoomRepository.cs",
+    "repository_path": "src/HotelManagement.Desktop/Data/RoomRepository.cs",
+    "source_sha256": "da19d4bd78509ebbf2460008e06fbdab33a453e0675fdd1534227c032514fc1c",
+    "repository_sha256": "da19d4bd78509ebbf2460008e06fbdab33a453e0675fdd1534227c032514fc1c",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Data/ServiceRepository.cs",
+    "repository_path": "src/HotelManagement.Desktop/Data/ServiceRepository.cs",
+    "source_sha256": "2f38023ded0c3ff8239ea6da75d27992664da887a671083ec04ab4ea6e3529f6",
+    "repository_sha256": "2f38023ded0c3ff8239ea6da75d27992664da887a671083ec04ab4ea6e3529f6",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Data/ServiceTransactionRepository.cs",
+    "repository_path": "src/HotelManagement.Desktop/Data/ServiceTransactionRepository.cs",
+    "source_sha256": "516f4ab720b473c76249b70a32dfac05de0c70a50460e2d546512adfaf4c4e0e",
+    "repository_sha256": "23b84bb0384371dcff651c70e2776c76c9333a6aef13dd8df86672ad24202d0c",
+    "unchanged": false
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Forms/MainForm.Designer.cs",
+    "repository_path": "src/HotelManagement.Desktop/Forms/MainForm.Designer.cs",
+    "source_sha256": "ce978de9ae318a11cf66eedfbd7341f0b20e13036e4f8128f39ec6621f69ccb1",
+    "repository_sha256": "ce978de9ae318a11cf66eedfbd7341f0b20e13036e4f8128f39ec6621f69ccb1",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Forms/MainForm.cs",
+    "repository_path": "src/HotelManagement.Desktop/Forms/MainForm.cs",
+    "source_sha256": "d759a5020a14b44303cff793d96f263e6185164bd72d61db2a7aa5a85804d363",
+    "repository_sha256": "d759a5020a14b44303cff793d96f263e6185164bd72d61db2a7aa5a85804d363",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Forms/MainForm.resx",
+    "repository_path": "src/HotelManagement.Desktop/Forms/MainForm.resx",
+    "source_sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+    "repository_sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "HotelManagement.Desktop.csproj",
+    "repository_path": "src/HotelManagement.Desktop/HotelManagement.Desktop.csproj",
+    "source_sha256": "f1262553aa74ae44ac059828875c7a33be79a3f5f555f203e038421bb6efde5d",
+    "repository_sha256": "74d45edadc0c5c67b9812636e51d4dd63348d08d65ae90a6d62e3151ea427f47",
+    "unchanged": false
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Models/BookingListItem.cs",
+    "repository_path": "src/HotelManagement.Desktop/Models/BookingListItem.cs",
+    "source_sha256": "ec1f6b126795e54ae83834ee24ecbebcd0ebe5e67111018ee9f3b61c5092f1fb",
+    "repository_sha256": "ec1f6b126795e54ae83834ee24ecbebcd0ebe5e67111018ee9f3b61c5092f1fb",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Models/BookingOption.cs",
+    "repository_path": "src/HotelManagement.Desktop/Models/BookingOption.cs",
+    "source_sha256": "1c1a8bf7fe3f8e641eed66cb3167eab5b052f8a198ba8606683d300717ad6330",
+    "repository_sha256": "1c1a8bf7fe3f8e641eed66cb3167eab5b052f8a198ba8606683d300717ad6330",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Models/BookingPaymentItem.cs",
+    "repository_path": "src/HotelManagement.Desktop/Models/BookingPaymentItem.cs",
+    "source_sha256": "580d36e96cc6aa95b64107dbf79db6953f4d056ba974553921ab34d18f82b237",
+    "repository_sha256": "580d36e96cc6aa95b64107dbf79db6953f4d056ba974553921ab34d18f82b237",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Models/HotelOption.cs",
+    "repository_path": "src/HotelManagement.Desktop/Models/HotelOption.cs",
+    "source_sha256": "2df512ec91bdc330ae45dbd8ac7fd700420d4aa294989b68ad1f8e7408f93828",
+    "repository_sha256": "2df512ec91bdc330ae45dbd8ac7fd700420d4aa294989b68ad1f8e7408f93828",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Models/PaymentSummary.cs",
+    "repository_path": "src/HotelManagement.Desktop/Models/PaymentSummary.cs",
+    "source_sha256": "3b1b20c9d473acbeb3fc664cc0324b6b917868c15ad40069acdd366522754dd4",
+    "repository_sha256": "3b1b20c9d473acbeb3fc664cc0324b6b917868c15ad40069acdd366522754dd4",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Models/RoomCatalogItem.cs",
+    "repository_path": "src/HotelManagement.Desktop/Models/RoomCatalogItem.cs",
+    "source_sha256": "5c952724fef88b7d3deeb81e1cd9c4fc4c151f10f8e48301b670c114c442b0eb",
+    "repository_sha256": "5c952724fef88b7d3deeb81e1cd9c4fc4c151f10f8e48301b670c114c442b0eb",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Models/ServiceChange.cs",
+    "repository_path": "src/HotelManagement.Desktop/Models/ServiceChange.cs",
+    "source_sha256": "d9e1f551fc769f8e65039a552875bc285b333bc721bcb7064e29e1dd067ef2f7",
+    "repository_sha256": "d9e1f551fc769f8e65039a552875bc285b333bc721bcb7064e29e1dd067ef2f7",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "Program.cs",
+    "repository_path": "src/HotelManagement.Desktop/Program.cs",
+    "source_sha256": "713521d4904aba8125fcdd772d17ab2122c271eb26cbedb3d37a4f31af6786c3",
+    "repository_sha256": "713521d4904aba8125fcdd772d17ab2122c271eb26cbedb3d37a4f31af6786c3",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "UI/AppTheme.cs",
+    "repository_path": "src/HotelManagement.Desktop/UI/AppTheme.cs",
+    "source_sha256": "4b86dd470ed8343716feff37c5bbe82f4ccf9ffc149aa50afd799e3642e0b65b",
+    "repository_sha256": "4b86dd470ed8343716feff37c5bbe82f4ccf9ffc149aa50afd799e3642e0b65b",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "UI/BookingsControl.cs",
+    "repository_path": "src/HotelManagement.Desktop/UI/BookingsControl.cs",
+    "source_sha256": "f5f4dc2d2fde83e13377677bbcc0a0a30c8ac36383c330537678af9a4f131cb5",
+    "repository_sha256": "f5f4dc2d2fde83e13377677bbcc0a0a30c8ac36383c330537678af9a4f131cb5",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "UI/BookingsControl.resx",
+    "repository_path": "src/HotelManagement.Desktop/UI/BookingsControl.resx",
+    "source_sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+    "repository_sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "UI/PaymentsControl.cs",
+    "repository_path": "src/HotelManagement.Desktop/UI/PaymentsControl.cs",
+    "source_sha256": "bc5287e6e1b6bf7169d0679ba238a4838b793a0bdd5f74933abbcd37deb7d81b",
+    "repository_sha256": "bc5287e6e1b6bf7169d0679ba238a4838b793a0bdd5f74933abbcd37deb7d81b",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "UI/PaymentsControl.resx",
+    "repository_path": "src/HotelManagement.Desktop/UI/PaymentsControl.resx",
+    "source_sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+    "repository_sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "UI/RoomsControl.cs",
+    "repository_path": "src/HotelManagement.Desktop/UI/RoomsControl.cs",
+    "source_sha256": "fc75fa13fdb637b371c36b7ae71e1f5d93938b5c0a20c468d0aa7c20da7d5131",
+    "repository_sha256": "fc75fa13fdb637b371c36b7ae71e1f5d93938b5c0a20c468d0aa7c20da7d5131",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "UI/RoomsControl.resx",
+    "repository_path": "src/HotelManagement.Desktop/UI/RoomsControl.resx",
+    "source_sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+    "repository_sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "UI/ServicesControl.cs",
+    "repository_path": "src/HotelManagement.Desktop/UI/ServicesControl.cs",
+    "source_sha256": "dc0f91ee8b8e1acecbbc937fdc2ca9b62ff206c0f8e602aec809bf72a6a1c195",
+    "repository_sha256": "dc0f91ee8b8e1acecbbc937fdc2ca9b62ff206c0f8e602aec809bf72a6a1c195",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "UI/ServicesControl.resx",
+    "repository_path": "src/HotelManagement.Desktop/UI/ServicesControl.resx",
+    "source_sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+    "repository_sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "UI/TransactionsControl.cs",
+    "repository_path": "src/HotelManagement.Desktop/UI/TransactionsControl.cs",
+    "source_sha256": "2131b4975834d142b0db48f8d993cea9f9d62eb3888a24982b6b9b48608f4be1",
+    "repository_sha256": "2131b4975834d142b0db48f8d993cea9f9d62eb3888a24982b6b9b48608f4be1",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "UI/TransactionsControl.resx",
+    "repository_path": "src/HotelManagement.Desktop/UI/TransactionsControl.resx",
+    "source_sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+    "repository_sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+    "unchanged": true
+  },
+  {
+    "source_archive": "HotelManagementApp.zip",
+    "source_path": "database.json",
+    "repository_path": "src/HotelManagement.Desktop/database.json",
+    "source_sha256": "a6b968a7ea0acc9cfa419d5e3b90a59271d1cf9f1a62e3898e5f5cbf459f8b0e",
+    "repository_sha256": "a6b968a7ea0acc9cfa419d5e3b90a59271d1cf9f1a62e3898e5f5cbf459f8b0e",
+    "unchanged": true
+  }
+]

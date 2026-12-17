@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SqlWorkbenchSqlProject Name="HotelManagement">
+  <Items>
+    <LogicalFolder Name="Connections" Type="2" Sorted="true">
+      <Items />
+    </LogicalFolder>
+    <LogicalFolder Name="Queries" Type="0" Sorted="true">
+      <Items>
+        <FileNode Name="CreateBookingPaymentSummaryProcedure.sql">
+          <FullPath>scripts/CreateBookingPaymentSummaryProcedure.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateBookingRoomCostFunction.sql">
+          <FullPath>scripts/CreateBookingRoomCostFunction.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateBookingRules.sql">
+          <FullPath>scripts/CreateBookingRules.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateClientBookingsFunction.sql">
+          <FullPath>scripts/CreateClientBookingsFunction.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateDatabase.sql">
+          <FullPath>scripts/CreateDatabase.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateHotelRoomSummaryCursorProcedure.sql">
+          <FullPath>scripts/CreateHotelRoomSummaryCursorProcedure.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateHotelRules.sql">
+          <FullPath>scripts/CreateHotelRules.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateIndexes.sql">
+          <FullPath>scripts/CreateIndexes.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateRelationships.sql">
+          <FullPath>scripts/CreateRelationships.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateRoomCatalogProcedure.sql">
+          <FullPath>scripts/CreateRoomCatalogProcedure.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateRoomCatalogView.sql">
+          <FullPath>scripts/CreateRoomCatalogView.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateRoomRules.sql">
+          <FullPath>scripts/CreateRoomRules.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateServiceDeactivationTrigger.sql">
+          <FullPath>scripts/CreateServiceDeactivationTrigger.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateStayRules.sql">
+          <FullPath>scripts/CreateStayRules.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CreateTables.sql">
+          <FullPath>scripts/CreateTables.sql</FullPath>
+        </FileNode>
+        <FileNode Name="DataModification.sql">
+          <FullPath>scripts/DataModification.sql</FullPath>
+        </FileNode>
+        <FileNode Name="FilteringQueries.sql">
+          <FullPath>scripts/FilteringQueries.sql</FullPath>
+        </FileNode>
+        <FileNode Name="GroupingQueries.sql">
+          <FullPath>scripts/GroupingQueries.sql</FullPath>
+        </FileNode>
+        <FileNode Name="InsertBookings.sql">
+          <FullPath>scripts/InsertBookings.sql</FullPath>
+        </FileNode>
+        <FileNode Name="InsertHotelData.sql">
+          <FullPath>scripts/InsertHotelData.sql</FullPath>
+        </FileNode>
+        <FileNode Name="InsertPaymentsAndServices.sql">
+          <FullPath>scripts/InsertPaymentsAndServices.sql</FullPath>
+        </FileNode>
+        <FileNode Name="InsertPeopleData.sql">
+          <FullPath>scripts/InsertPeopleData.sql</FullPath>
+        </FileNode>
+        <FileNode Name="InsertStayData.sql">
+          <FullPath>scripts/InsertStayData.sql</FullPath>
+        </FileNode>
+        <FileNode Name="JoinQueries.sql">
+          <FullPath>scripts/JoinQueries.sql</FullPath>
+        </FileNode>
+        <FileNode Name="ProjectionAndSorting.sql">
+          <FullPath>scripts/ProjectionAndSorting.sql</FullPath>
+        </FileNode>
+        <FileNode Name="SetOperations.sql">
+          <FullPath>scripts/SetOperations.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Subqueries.sql">
+          <FullPath>scripts/Subqueries.sql</FullPath>
+        </FileNode>
+        <FileNode Name="TestEmployeeHotelTrigger.sql">
+          <FullPath>scripts/TestEmployeeHotelTrigger.sql</FullPath>
+        </FileNode>
+        <FileNode Name="VerifyDatabase.sql">
+          <FullPath>scripts/VerifyDatabase.sql</FullPath>
+        </FileNode>
+      </Items>
+    </LogicalFolder>
+    <LogicalFolder Name="Miscellaneous" Type="3" Sorted="true">
+      <Items />
+    </LogicalFolder>
+  </Items>
+</SqlWorkbenchSqlProject>

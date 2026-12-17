@@ -1,0 +1,54 @@
+name: Build and database checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  desktop:
+    name: Build Windows Forms application
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Restore packages
+        run: dotnet restore HotelManagement.slnx
+      - name: Build Release
+        run: dotnet build HotelManagement.slnx --configuration Release --no-restore
+  database:
+    name: Install SQL Server demo and verify rollback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start disposable SQL Server
+        shell: bash
+        run: |
+          SQLCMDPASSWORD="Aa1!$(openssl rand -hex 16)"
+          echo "::add-mask::$SQLCMDPASSWORD"
+          echo "SQLCMDPASSWORD=$SQLCMDPASSWORD" >> "$GITHUB_ENV"
+          export MSSQL_SA_PASSWORD="$SQLCMDPASSWORD"
+          docker run -d --name hotel-sql -e ACCEPT_EULA=Y -e MSSQL_SA_PASSWORD -v "$GITHUB_WORKSPACE:/work:ro" -w /work mcr.microsoft.com/mssql/server:2022-latest
+      - name: Wait for SQL Server
+        shell: bash
+        run: |
+          for attempt in {1..60}; do
+            if docker exec -e SQLCMDPASSWORD hotel-sql /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -C -Q 'SELECT 1' >/dev/null 2>&1; then
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs hotel-sql
+          exit 1
+      - name: Install schema and demo data, then run assertions
+        run: docker exec -e SQLCMDPASSWORD hotel-sql /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -C -b -V 16 -f 65001 -i database/Install.sql
+      - name: Confirm existing database is protected
+        shell: bash
+        run: |
+          if docker exec -e SQLCMDPASSWORD hotel-sql /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -C -b -V 16 -f 65001 -i database/Install.sql; then
+            echo 'ERROR: installer should reject an existing database.'
+            exit 1
+          fi
+          docker exec -e SQLCMDPASSWORD hotel-sql /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -C -b -V 16 -f 65001 -i database/SmokeTest.sql
